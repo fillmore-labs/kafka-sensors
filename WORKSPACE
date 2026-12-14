@@ -104,9 +104,9 @@ http_archive(
 http_archive(
     name = "io_bazel_rules_avro",
     patches = ["//third_party/rules_avro:rules_avro.patch"],
-    sha256 = "d92109e9333acd65e1f8071397802e3c14e43cd6193ff0f529c57083e4840a12",
-    strip_prefix = "rules_avro-c14ea879bb28083cb1dc555d2014da66a2c1ec06",
-    url = "https://github.com/chenrui333/rules_avro/archive/c14ea879bb28083cb1dc555d2014da66a2c1ec06.tar.gz",
+    sha256 = "ccee609dd783bc1ef4868d5381f9c086afe3001e294edb7df538494795670ada",
+    strip_prefix = "rules_avro-33c4b00408ce74e1b66d1e28463152fcb3ca0007",
+    url = "https://github.com/chenrui333/rules_avro/archive/33c4b00408ce74e1b66d1e28463152fcb3ca0007.tar.gz",
 )
 
 # ---
